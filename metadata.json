@@ -1,0 +1,6 @@
+{
+  "name": "Huddle",
+  "description": "Lock your phones down together. Break it, and everyone loses the streak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
